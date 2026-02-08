@@ -1,0 +1,945 @@
+<html lang="ru"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Резюме Черняк Даниил</title>
+<link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+<style>
+        /* Обязательные стили для Scrollspy */
+        .scrollspy-example {
+            position: relative;
+            height: 400px; /* Фиксированная высота */
+            overflow-y: auto; /* Включаем прокрутку */
+            padding: 1rem;
+        }
+        
+        /* Стили для вложенной навигации, чтобы она выглядела аккуратно */
+        #navbar-example3 .nav-link {
+            font-size: 0.9rem;
+        }
+        #navbar-example3 .nav .nav-link {
+            padding-left: 1.5rem; /* Отступ для вложенных элементов */
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <div class="container mb-5">
+        <!-- header -->
+        <header class="d-flex justify-content-center py-3">
+        <ul class="nav nav-pills">
+            <li class="nav-item "><a href="#about-me" class="nav-link" aria-current="page">Обо мне</a></li>
+            <li class="nav-item "><a href="#skills" class="nav-link">Навыки</a></li>
+            <li class="nav-item "><a href="#job" class="nav-link">Работа</a></li>
+            <li class="nav-item "><a href="#clients" class="nav-link">Клиенты</a></li>
+            <li class="nav-item "><a href="#prices" class="nav-link">Тарифы</a></li>
+        </ul>
+        </header>
+
+        <!-- Hero -->
+        <div class="d-flex flex-column align-items-center py-3" id="about-me">
+            <img src="img/my-photo.jpg" class="bd-placeholder-img rounded-circle mb-3" width="160" height="160" />
+            <h1 class="fw-normal">Даниил Черняк</h1>
+            <p class="lead text-center">Я SEO-специалист и Back-end разработчик</p>
+            <div class="d-flex flex-row text-center gap-2">
+                <a href="https://hh.ru/resume/f70243b1ff081a4e270039ed1f55743642494d" target="_blank" class="text-decoration-none"> 
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 136 136" fill="none">
+                        <g clip-path="url(#clip0_21_14891)">
+                        <path d="M68 136C105.555 136 136 105.555 136 68C136 30.4446 105.555 0 68 0C30.4446 0 0 30.4446 0 68C0 105.555 30.4446 136 68 136Z" fill="#FF0002"/>
+                        <path d="M101.857 58.1011C99.7493 55.9727 96.7573 54.8167 93.1057 54.8167C88.5633 54.8167 85.0817 56.6187 83.0757 60.0051V43.2227H72.5493V89.2179H83.0757V73.0475C83.0757 69.2803 83.8645 66.8663 85.0477 65.4451C86.1969 64.0307 87.8085 63.4799 89.5561 63.4799C91.0997 63.4799 92.3169 63.9627 93.1737 64.8331C94.0305 65.7375 94.5201 67.1179 94.5201 69.0491V89.1771H105.047V67.0227C105.053 63.2555 103.931 60.1955 101.857 58.1011Z" fill="white"/>
+                        <path d="M54.5156 54.8167C49.9732 54.8167 46.4916 56.6187 44.4856 60.0051V43.2227H33.9592V89.2179H44.4856V73.0475C44.4856 69.2803 45.2744 66.8663 46.4576 65.4451C47.6068 64.0307 49.2184 63.4799 50.966 63.4799C52.5096 63.4799 53.7268 63.9627 54.5836 64.8331C55.4404 65.7375 55.93 67.1179 55.93 69.0491V89.1771H66.4564V67.0227C66.4564 63.2555 65.3412 60.1955 63.2332 58.0671C61.1592 55.9455 58.1672 54.8167 54.5156 54.8167Z" fill="white"/>
+                        </g>
+                        <defs>
+                        <clipPath id="clip0_21_14891">
+                        <rect width="136" height="136" fill="white"/>
+                        </clipPath>
+                        </defs>
+                    </svg>
+                </a>
+
+                <a href="https://www.linkedin.com/in/daniil-chernyak-madhatterflava/" target="_blank" class="text-decoration-none"> 
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
+                    <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
+                </svg>
+                </a> 
+                <a href="https://t.me/xxxtentationxx" target="_blank" class="text-decoration-none"> 
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-telegram" viewBox="0 0 16 16">
+                        <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM8.287 5.906c-.778.324-2.334.994-4.666 2.01-.378.15-.577.298-.595.442-.03.243.275.339.69.47l.175.055c.408.133.958.288 1.243.294.26.006.549-.1.868-.32 2.179-1.471 3.304-2.214 3.374-2.23.05-.012.12-.026.166.016.047.041.042.12.037.141-.03.129-1.227 1.241-1.846 1.817-.193.18-.33.307-.358.336a8.154 8.154 0 0 1-.188.186c-.38.366-.664.64.015 1.088.327.216.589.393.85.571.284.194.568.387.936.629.093.06.183.125.27.187.331.236.63.448.997.414.214-.02.435-.22.547-.82.265-1.417.786-4.486.906-5.751a1.426 1.426 0 0 0-.013-.315.337.337 0 0 0-.114-.217.526.526 0 0 0-.31-.093c-.3.005-.763.166-2.984 1.09z"/>
+                    </svg>
+                </a>   
+                <a href="mailto:blackmamba0098@gmail.com" class="text-decoration-none"> 
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+                        <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4Zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2Zm13 2.383-4.708 2.825L15 11.105V5.383Zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741ZM1 11.105l4.708-2.897L1 5.383v5.722Z"/>
+                    </svg>
+                </a>
+                <a href="tel:89262311952" class="text-decoration-none"> 
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="bi bi-telephone-forward" viewBox="0 0 16 16">
+                    <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511zm10.762.135a.5.5 0 0 1 .708 0l2.5 2.5a.5.5 0 0 1 0 .708l-2.5 2.5a.5.5 0 0 1-.708-.708L14.293 4H9.5a.5.5 0 0 1 0-1h4.793l-1.647-1.646a.5.5 0 0 1 0-.708z"/>
+                    </svg>
+                </a>    
+            </div>
+        </div>
+        <h2 id="skills" class="text-center mt-5 mb-5">Навыки</h2>
+        <div class="row">
+            <div class="col-4">
+                <nav id="navbar-example3" class="h-100 flex-column align-items-stretch pe-4 border-end">
+                <nav class="nav nav-pills flex-column">
+                    <a class="nav-link" href="#item-1">SEO</a>
+                    <nav class="nav nav-pills flex-column">
+                    <a class="nav-link ms-3 my-1" href="#item-1-1">Семантическое ядро</a>
+                    <a class="nav-link ms-3 my-1" href="#item-1-2">On-page</a>
+                    <a class="nav-link ms-3 my-1" href="#item-1-3">Off-page</a>
+                    <a class="nav-link ms-3 my-1" href="#item-1-4">Tech-page</a>
+                    <a class="nav-link ms-3 my-1" href="#item-1-5">Сервисы</a>
+                    </nav>
+                    <a class="nav-link" href="#item-2">SMM</a>
+                    <a class="nav-link" href="#item-3">Разработка</a>
+                    <a class="nav-link" href="#item-4">Контроль и коммунакция</a>
+                    <nav class="nav nav-pills flex-column">
+                    <a class="nav-link ms-3 my-1" href="#item-4-1">Сервисы</a>
+                    </nav>
+                    <a class="nav-link" href="#item-5">Project Management</a>
+                </nav>
+                </nav>
+            </div>
+
+            <div class="col-8">
+                <div data-bs-spy="scroll" data-bs-target="#navbar-example3" data-bs-smooth-scroll="true" class="scrollspy-example" tabindex="0">
+                <div id="item-1">
+                    <h4>SEO</h4>
+                </div>
+                <div id="item-1-1" class="border-bottom pb-3 mb-3">
+                    <p class="h5">Семантическое ядро</p>
+                    <p>
+                        Умение собирать глубокое семантическое ядро и кластеризировать до 200 000 запросов в одной категории.
+                    </p>
+                    <div class="accordion mt-2 mb-2" id="accordionSemanticCore">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                Инструменты для сбора
+                            </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionSemanticCore">
+                                <div class="accordion-body">
+                                    <ul>
+                                        <li>Yandex.WordStat</li>
+                                        <li>SERanking</li>
+                                        <li>SemRush</li>
+                                        <li>KeyCollector</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    Сферы сбора
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionSemanticCore">
+                                <div class="accordion-body">
+                                    <ul>
+                                        <li>Одежда</li>
+                                        <li>Game Dev</li>
+                                        <li>Искуственный интеллект</li>
+                                        <li>Аренда складов</li>
+                                        <li>Строительный материалы</li>
+                                        <li>Маркетплейсы</li>
+                                        <li>Автомобили</li>
+                                    </ul>                            
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    Языки сбора
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionSemanticCore">
+                                <div class="accordion-body">
+                                    <ul>
+                                        <li>Английский <span class="badge bg-primary rounded-pill">EN</span></li>
+                                        <li>Немецкий <span class="badge bg-primary rounded-pill">DE</span></li>
+                                        <li>Французский <span class="badge bg-primary rounded-pill">FR</span></li>
+                                        <li>Итальянский <span class="badge bg-primary rounded-pill">IT</span></li>
+                                        <li>Испанский <span class="badge bg-primary rounded-pill">ES-ES</span></li>
+                                        <li>Латино-американский испанский <span class="badge bg-primary rounded-pill">ES</span></li>
+                                        <li>Шведский <span class="badge bg-primary rounded-pill">SV</span></li>
+                                        <li>Русский <span class="badge bg-primary rounded-pill">RU</span></li>
+                                        <li>Украинский <span class="badge bg-primary rounded-pill">UA</span></li>
+                                        <li>Китайский Традиционный <span class="badge bg-primary rounded-pill">ZH</span></li>
+                                        <li>Китайский Упрощенный <span class="badge bg-primary rounded-pill">ZH-HK</span></li>
+                                        <li>Корейский <span class="badge bg-primary rounded-pill">KO</span></li>
+                                        <li>Японский <span class="badge bg-primary rounded-pill">JP</span></li>
+                                        <li>Португальский <span class="badge bg-primary rounded-pill">PT</span></li>
+                                        <li>Арабский <span class="badge bg-primary rounded-pill">AR</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div id="item-1-2" class="border-bottom pb-3 mb-3">
+                    <h5>On-page</h5>
+                    <p>
+                        Это процесс оптимизации отдельных страниц сайта для улучшения их позиций 
+                        в поисковой выдаче и привлечения большего количества релевантного трафика. В отличие от Off-page SEO, 
+                        которое фокусируется на внешних факторах, On-page SEO охватывает все аспекты, находящиеся непосредственно на сайте: 
+                        контент и элементы HTML.
+                    </p>
+                    <div class="accordion mt-2 mb-2" id="accordionOnPage">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1">
+                                Метаданные
+                            </button>
+                            </h2>
+                            <div id="collapse1" class="accordion-collapse collapse" data-bs-parent="#accordionOnPage">
+                                <div class="accordion-body">
+                                    <p>
+                                        Метаданные оказывают важное влияние на поисковую оптимизацию. Благодаря им поисковики понимают, о чём сайт, 
+                                        и в зависимости от этого показывают его в выдаче по релевантным запросам. По сути, метаданные в SEO — 
+                                        это навигационные знаки для поисковиков. Без их грамотной настройки даже хороший контент может остаться 
+                                        невидимым.
+                                    </p>
+                                    <p>Грамотно настроенные метаданные помогают:</p>
+                                    <ul>
+                                        <li>Повысить позиции страниц сайта в поиске</li>
+                                        <li>Сделать сайт привлекательнее для пользователей</li>
+                                        <li>Управлять видимостью контента</li>
+                                        <li>Повысить конверсии через кликабельные сниппеты</li>
+                                    </ul>
+                                    <p>
+                                        <a href="https://practicum.yandex.ru/blog/metadannye-kak-ispolzuyutsya/" target="_blank" class="text-decoration-none">
+                                            С чем я работаю:
+                                        </a>
+                                        </p>
+                                    <ul>
+                                        <li>Title — метазаголовок</li>
+                                        <li>Meta Description — метаописание</li>
+                                        <li>Meta Robots</li>
+                                        <li>Микроразметка - Structured Data</li>
+                                        <li>Canonical URL</li>
+                                    </ul>   
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                                    Контент
+                                </button>
+                            </h2>
+                            <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#accordionOnPage">
+                                <div class="accordion-body">
+                                    <p>Создание уникального и информативного контента, при помощи:</p>
+                                    <ul>
+                                        <li>ИИ анализа контента</li>
+                                        <li>Анализа конкурентов</li>
+                                        <li>Google Natural Language</li>
+                                        <li>Анализа плотности текста</li>
+                                    </ul>   
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                                    Заголовки и подзаголовки
+                                </button>
+                            </h2>
+                            <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#accordionOnPage">
+                                <div class="accordion-body">
+                                    <p>Наполнение сайта структурированными заголовками (h1, h2, h3 и т. д.) для удобства пользователей и поисковых систем.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse3">
+                                    URL-адреса
+                                </button>
+                            </h2>
+                            <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#accordionOnPage">
+                                <div class="accordion-body">
+                                    <p>Создание оптимизированных ЧПУ (человеко-понятный URL) адресов, отражающих содержание страниц.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse3">
+                                    Перелинковка
+                                </button>
+                            </h2>
+                            <div id="collapse5" class="accordion-collapse collapse" data-bs-parent="#accordionOnPage">
+                                <div class="accordion-body">
+                                    <p>
+                                        Размещение сквозных и контекстных ссылок для создания внутренней ссылочной массы, 
+                                        позволяющей поисковым роботам передавать вес на страницы, включая создание удобства для пользователей в навигации по сайту.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div id="item-1-3" class="border-bottom pb-3 mb-3">
+                    <h5>Off-page</h5>
+                    <p>Это совокупность внешних факторов и методов оптимизации, направленных на улучшение видимости и авторитета сайта в поисковых системах, находящимися за его пределами.</p>
+                    <ul>
+                        <li>Закупка внешних ссылок FatJoe, GoGetLinks:</li>
+                        <ul>
+                            <li>Контекстные ссылки</li>
+                            <li>Статьи</li>
+                            <li>Guest Posting</li>
+                            <li>Публикации в СМИ</li>
+                        </ul>
+                        <li>Закупка отзывов</li>
+                        <li>Размещение на Яндекс и Google Картах</li>
+                    </ul>
+                </div>
+                <div id="item-1-4" class="border-bottom pb-3 mb-3">
+                    <h5>Tech-page</h5>
+                    <p>Это часть-процесса внутренней оптимизации направленная на улучшение адаптивности технической стороны сайта на уровне кода под требования Google и Яндекса:</p>
+                    <ul>
+                        <li>Оптимизация скорости загрузки страниц, включая постановку ТЗ на разработчиков</li>
+                        <li>Оптимзиация изображений webp и видео-роликов webm</li>
+                        <li>Адаптивность страниц для мобильных устройств (верстка)</li>
+                        <li>Работа с HTTP заголовками: Last-Modified, Not Modified</li>
+                        <li>Работа со статусами ответов: 2xx, 3xx, 4xx (.htaccess)</li>
+                        <li>Составление robot.txt, sitemap.xml</li>
+                    </ul>
+                </div>
+                <div id="item-1-5" class="border-bottom pb-3 mb-3">
+                    <h5>Сервисы</h5>
+                    <p>Практический опыт в работе со следующими сервисами:</p>
+                    <ul>
+                        <li>Google Analytics 4</li>
+                        <li>Gooogle Search Console</li>
+                        <li>SemRush</li>
+                        <li>SeRanking</li>
+                        <li>Microsoft Bing WebMaster</li>
+                        <li>Microsoft Clarity</li>
+                        <li>Yandex WebMaster</li>
+                        <li>Optimizely A/B tests</li>
+                        <li>Screaming Frog</li>
+                    </ul>
+                </div>
+                <div id="item-2" class="border-bottom pb-3 mb-3">
+                    <h4>SMM</h4>
+                    <ul>
+                        <li>Парсинг аудиторий</li>
+                        <li>Создание таргетированной рекламы в VK, Instagram, YouTube, Telegram</li>
+                        <li>Создание креативов: Adobe Photoshop, Gemini AI, Adobe Premier</li>
+                        <li>Умение анализировать показатели ROI, CTR, CAC, LTV, CR</li>
+                    </ul>
+                </div>
+                <div id="item-3" class="border-bottom pb-3 mb-3">
+                    <h4>Разработка</h4>
+                    <div class="accordion mt-2 mb-2" id="accordionDevelopment">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse10" aria-expanded="true" aria-controls="collapse10">
+                                Frontend
+                            </button>
+                            </h2>
+                            <div id="collapse10" class="accordion-collapse collapse show" data-bs-parent="#accordionDevelopment">
+                                <div class="accordion-body">
+                                    <ul>
+                                        <li>HTML и CSS, JS:</li>
+                                        <ul>
+                                            <li>Адаптивная верстка (Vanila, Bootstrap)</li>
+                                            <li>Анимированные элементы (Vanila JS + Three.js)</li>
+                                            <li>Создание скриптов + Google Apps Scripts</li>
+                                            <li>Двухфакторная аутентификация</li>
+                                        </ul>
+                                        <li>Фреймворки:</li>
+                                        <ul>
+                                            <li>React</li>
+                                            <li>Nuxt</li>
+                                            <li>Next</li>
+                                        </ul>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse11" aria-expanded="false" aria-controls="collapse11">
+                                    Backend
+                                </button>
+                            </h2>
+                            <div id="collapse11" class="accordion-collapse collapse" data-bs-parent="#accordionDevelopment">
+                                <div class="accordion-body">
+                                    <p>Навыки в разработке</p>
+                                    <ul>
+                                        <li>Многопоточная обработка запросов к API (threads)</li>
+                                        <li>Создание очередей в Django REST framework с использованием Celery, Redis.</li>
+                                        <li>Искуственный интеллект</li>
+                                        <li>SQLAlchemy</li>
+                                        <li>Django Rest Framework</li>
+                                        <li>Fast Api</li>
+                                        <li>Docker</li>
+                                        <li>Парсинг данных Silenium, Soup</li>
+                                    </ul> 
+                                    <p>Проекты:</p> 
+                                    <ul>
+                                        <li>Голосовой помощник для Twitch</li>
+                                        <ul>
+                                            <li>Vosk</li>
+                                            <li>Twitch API</li>
+                                            <li>Django REST Framework (DRF)</li>
+                                            <li>Приложение на pyQt5</li>
+                                        </ul>
+                                        <li>Биддер ставок для Wildberries</li>
+                                        <ul>
+                                            <li>Wildberries API</li>
+                                            <li>Django REST Framework (DRF)</li>
+                                        </ul>
+                                        <li>Репрайсер для Wildberries</li>
+                                        <ul>
+                                            <li>Wildberries API</li>
+                                            <li>Frontend - Next.js</li>
+                                            <li>Django REST Framework (DRF)</li>
+                                        </ul>
+                                        <li>Сервис для проведения турниров по Valorant</li>
+                                        <ul>
+                                            <li>Django REST Framework (DRF)</li>
+                                            <li>Riot Games API</li>
+                                        </ul>
+                                        <li>Разработка нейросети для генерации лиц в книгах</li>
+                                        <li>Чат бот в Telegram</li>
+                                        <li>Создание сайта для <a href="https://o2yo.ru/" target="_blank">кальянной О2</a> и создание бота</li>
+                                    </ul>                          
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                    <div id="item-4" class="pb-3 mb-3">
+                        <h4>Контроль и коммунакция</h4>
+                    </div>
+                    <div id="item-4-1" class="border-bottom pb-3 mb-3">
+                        <h5>Сервисы</h5>
+                        <ul>
+                            <li>Jira</li>
+                            <li>Confluence</li>
+                            <li>Slack</li>
+                            <li>Google Sheets (+ Google Apps Scripts)</li>
+                            <li>Google Docs</li>
+                            <li>Figma</li>
+                            <li>Miro</li>
+                        </ul>
+                    </div>
+                <div id="item-5" class="pb-3 mb-3">
+                        <h4>Project Management</h4>
+                        <ul>
+                            <li>Управление командой из 2 разработчиков нейронной сети</li>
+                            <ul>
+                                <li>Постановка и контроль выполнения задач (Jira)</li>
+                                <li>Создание макетов дизайна (Figma)</li>
+                                <li>Общение заказчиком</li>
+                                <li>Составление договора</li>
+                                <li>Контроль фикса багов</li>
+                                <li>Составление примерной архитектуры</li>
+                            </ul>
+                            <li>Управление командой из разработчиков и дизайнера</li>
+                            <ul>
+                                <li>Постановка и контроль выполнения задач</li>
+                                <li>Создание макетов дизайна</li>
+                                <li>Составление ТЗ для разработчиков для каждой страницы</li>
+                            </ul>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+            
+        
+        <h2 id="job" class="mt-5 text-center">Работа</h2>
+        <div class="row featurette mb-5">
+            <div class="col-md-7">
+                <h2 class="featurette-heading fw-normal lh-1">
+                    <a href="https://www.g5.com/" target="_blank" class="text-decoration-none">
+                        G5 Entertainment Group (G5 Games)</a>
+                        <br>
+                        <span class="text-body-secondary">GameDev</span>
+                    </h2>
+                    <p class="text-body-secondary">Июнь 2023 — Февраль 2026 (2 года и 9 месяцев)</p>
+                <ul>
+                    <li>Сбор семантического ядра</li>
+                    <li>Структурирование семантического ядра (группировка, категоризация)</li>
+                    <li>Создание категорий и заполнение title'ов, description'ов, мета-тегов с использованием запросов из семантического ядра</li>
+                    <li>Составление robot.txt, sitemap</li>
+                    <li>Снятие позиций по основным категориям сайта в SERanking, SEMRUSH</li>
+                    <li>Работа с сервисом Optimizely для проведения A/B тестирования</li>
+                    <li>Анализ сайта на ошибки с использованием ScreamingFrog</li>
+                    <li>Улучшение видимости сайта на основании позиций сайта</li>
+                    <li>Анализ изменения важных страниц в Google Search Console, Bing Webmaster</li>
+                    <li>Аналитика статистики (при помощи Google Analytics 4)</li>
+                    <li>Работа с Европейскими Локаляи (EN, DE, JP, Zh, ES, FR, AR)</li>
+                    <li>Оптимизация страниц на основании первых 10-ти конкурентов выдачи поисковых систем (работа со снипетами, CTR)</li>
+                    <li>Работа с AI Gemini, ChatGPT-4o</li>
+                    <li>Анализ конверсии ключевых страниц</li>
+                    <li>Взаимодействие с копирайтерами, верстальщиками, программистами, дизайнерами, аналитиками на уровне ТЗ</li>
+                    <li>Верстка страниц для А/Б тестов при помощи HTML, CSS, JS</li>
+                    <li>Работа по методологии Scrum с использованием jira.</li>
+                    <li>Создание экспериментов в Monday</li>
+                    <li>Общение с иностранными партнерами</li>
+                    <li>Закупка ссылок FatJoe</li>
+                </ul>
+            </div>
+            <div class="col-md-5">
+                <img src="img/g5-logo.png" class="bd-placeholder-img rounded-circle mb-3 w-100" />
+            </div>
+        </div>
+
+        <canvas id="sessionsChart"></canvas>
+
+        <div class="row featurette mt-5 mb-5">
+            <div class="col-md-7">
+                <h2 class="featurette-heading fw-normal lh-1">
+                    <a href="https://www.sdvor.com/" target="_blank" class="text-decoration-none">
+                        Строительный двор</a>
+                        <br>
+                        <span class="text-body-secondary">Интернет-магазин</span>
+                    </h2>
+                    <p class="text-body-secondary">Март 2022 — Сентябрь 2022 (7 месяцев)</p>
+                <ul>
+                    <li>Сбор семантического ядра</li>
+                    <li>Структурирование семантического ядра в KeyCollector'е (группировка, категоризация)</li>
+                    <li>Создание категорий в CMS (SAP) и заполнение title'ов, description'ов, мета-тегов с использованием запросов из семантического ядра</li>
+                    <li>Составление robot.txt, sitemap</li>
+                    <li>Снятие позиций по основным категориям сайта в Allpositions.ru</li>
+                    <li>Анализ конкурентов с использованием MEGAINDEX, PR-CY</li>
+                    <li>Анализ сайта на ошибки с использованием ScreamingFrog</li>
+                    <li>Улучшение видимости сайта на основании позиций сайта</li>
+                    <li>Анализ изменения важных страниц в Yandex Webmaster</li>
+                    <li>Аналитика статистики (при помощи Google Analytics 4)</li>
+                    <li>Оптимизация страниц на основании первых 10-ти конкурентов выдачи поисковых систем (работа со снипетами, CTR)</li>
+                    <li>Продакшн: создание анимированного ролика, сведение и мастеринг звука</li>
+                    <li>Анализ конверсии ключевых страниц</li>
+                    <li>Взаимодействие с копирайтерами, верстальщиками, программистами, дизайнерами, аналитиками на уровне ТЗ</li>
+                </ul>
+            </div>
+            <div class="col-md-5">
+                <img src="img/sdvor.jpg" class="bd-placeholder-img rounded-circle mb-3 w-100" />
+            </div>
+        </div>
+        <h3>Результаты</h3>
+        <p>
+            <a class="text-decoration-none" target="_blank" href="https://docs.google.com/spreadsheets/d/1K5sQeh6EZXFWBTx0Wc4hxMhYZRZIu4l9/edit?usp=sharing&ouid=104911437730398553572&rtpof=true&sd=true">
+            Общее количество ключей в топе Яндекса и Google
+            </a>         
+        </p>
+        <p>
+
+        <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSdvor" aria-expanded="false" aria-controls="collapseSdvor">
+            Скриншоты
+        </button>
+        </p>
+        <div class="collapse" id="collapseSdvor">
+            <div class="card card-body">
+                <img src="img/sdovr-1.webp" class="bd-placeholder-img  mb-3 w-100" />
+                <img src="img/sdvor-2.webp" class="bd-placeholder-img  mb-3 w-100" /> 
+                <img src="img/sdvor-3.webp" class="bd-placeholder-img  mb-3 w-100" />  
+                <img src="img/sdvor-4.webp" class="bd-placeholder-img  mb-3 w-100" /> 
+                <img src="img/sdvor-5.webp" class="bd-placeholder-img  mb-3" width="300" />               
+            </div>
+        </div>
+
+        <div class="row featurette mt-5 mb-5">
+            <div class="col-md-7">
+                <h2 class="featurette-heading fw-normal lh-1">
+                    <a href="https://mti.moscow/" target="_blank" class="text-decoration-none" rel="nofollow">
+                        ОАНО "МОИ" (ОАНО ВО "МосТех" - нынешнее) 
+                    </a>
+                        <br>
+                        <span class="text-body-secondary">Интернет-магазин</span>
+                    </h2>
+                    <p class="text-body-secondary">Март 2021 — Март 2022 (1 год и 1 месяц)</p>
+                    <p>
+                        <strong>Предисловие:</strong> Больше 80% сайта по мета информации + микроразметке и оптимизации сделано мной.
+                        <br>
+                        <strong>Топ по ВЧ-ключам Google:</strong> Альберт Эйнштейн, диплом, пожарная безопасность, прикладная информатика…
+                    </p>
+                <ul>
+                    <li>Сбор семантического ядра</li>
+                    <li>Структурирование семантического ядра в KeyCollector'е (группировка, категоризация)</li>
+                    <li>Создание категорий в CMS (MODX) и заполнение title'ов, description'ов, мета-тегов с использованием запросов из семантического ядра</li>
+                    <li>Составление robot.txt, sitemap</li>
+                    <li>Составление страниц Canonicals</li>
+                    <li>Подключение сайта к Yandex Webmaster и Google Search Console</li>
+                    <li>Снятие позиций по основным категориям сайта в Allpositions.ru</li>
+                    <li>Анализ сайта на ошибки с использованием ScreamingFrog</li>
+                    <li>Анализ конкурентов с использованием MEGAINDEX, PR-CY</li>
+                    <li>Улучшение видимости сайта на основании позиций сайта</li>
+                    <li>Анализ изменения важных страниц в Yandex Webmaster</li>
+                    <li>Аналитика статистики (при помощи Yandex Метрики, Google Analytics)</li>
+                    <li>Оптимизация страниц на основании первых 10-ти конкурентов выдачи поисковых систем (работа со снипетами, CTR)</li>
+                    <li>Анализ конверсии ключевых страниц</li>
+                    <li>Взаимодействие с копирайтерами, верстальщиками, программистами, дизайнерами, аналитиками на уровне ТЗ</li>
+                    <li>Копирайтинг</li>
+                    <li>Работа с Tilda (доработка двухфакторной аутентификации, создание таймера (js))</li>
+                    <li>Подтягивание блоков (сквозной блок) - jQuery</li>
+                    <li>Продакшн: создание анимированного ролика, сведение и мастеринг звука</li>
+                    <li>Работа по методологии Scrum с использованием Wrike</li>
+                </ul>
+            </div>
+            <div class="col-md-5">
+                <img src="img/mti-logo.png" class="bd-placeholder-img rounded-circle mb-3 w-100" />
+            </div>
+        </div>
+        <h3>Результаты</h3>
+        <p>
+            <a class="text-decoration-none" target="_blank" href="https://docs.google.com/spreadsheets/d/1MUIkJB5opW9iDFQRFuSrddey18RD3PAm/edit?usp=sharing&ouid=104911437730398553572&rtpof=true&sd=true">
+            Общее количество ключей в топе Яндекса и Google
+            </a>         
+        </p>
+        <p>
+
+        <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMTI" aria-expanded="false" aria-controls="collapseMTI">
+            Скриншоты
+        </button>
+        </p>
+        <div class="collapse" id="collapseMTI">
+            <div class="card card-body">
+                <p>ТОП оптимизированных статей (включая создание обложек):</p>
+                <ul>
+                    <li>
+                        <a href="https://mti.moscow/articles/kakoj-zhe-albert-ejnshtejn-na-samom-dele" target="_blank" class="text-decoration-none" rel="nofollow">
+                            Какой же Альберт Эйнштейн на самом деле?
+                        </a>
+                    </li>
+                        <li>
+                        <a href="https://mti.moscow/articles/10-samyix-strannyix-institutov-mira" target="_blank" class="text-decoration-none" rel="nofollow">
+                            10 самых странных институтов мира
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://mti.moscow/articles/kolledzh-vs-vuz" target="_blank" class="text-decoration-none" rel="nofollow">
+                            Колледж VS ВУЗ
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://mti.moscow/articles/kak-pisat-diplomnuyu-rabotu" target="_blank" class="text-decoration-none" rel="nofollow">
+                            Как писать дипломную работу?
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://mti.moscow/articles/nuzhen-li-diplom-o-vyisshem-obrazovanii" target="_blank" class="text-decoration-none" rel="nofollow">
+                            Нужен ли диплом о высшем образовании?
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://mti.moscow/articles/literatura-dlya-kursovoj-rabotyi" target="_blank" class="text-decoration-none" rel="nofollow">
+                            Литература для курсовой работы
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://mti.moscow/articles/vyibor-budushhej-speczialnosti" target="_blank" class="text-decoration-none" rel="nofollow">
+                            Выбор будущей специальности
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://mti.moscow/articles/otkryivaj-biznes-vmeste-s-mti" target="_blank" class="text-decoration-none" rel="nofollow">
+                            Открывай бизнес вместе с МТИ
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://mti.moscow/articles/kak-izbezhat-vyigoraniya-v-proczesse-uchyobyi" target="_blank" class="text-decoration-none" rel="nofollow">
+                            Как избежать выгорания в процессе учёбы?
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://mti.moscow/articles/top-5-servisov-dlya-napisaniya-kursovyix-i-diplomn" target="_blank" class="text-decoration-none" rel="nofollow">
+                            ТОП-5 сервисов для написания курсовых и дипломных работ
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://mti.moscow/articles/rasshireniya-dlya-brauzera-kotoryie-pomogut-studen" target="_blank" class="text-decoration-none" rel="nofollow">
+                            Расширения для браузера, которые помогут студенту
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://mti.moscow/articles/prikladnaya-informatika-budushhee" target="_blank" class="text-decoration-none" rel="nofollow">
+                            Прикладная информатика - будущее
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://mti.moscow/articles/vyisshee-obrazovanie-dlya-tex-komu-za-30" target="_blank" class="text-decoration-none" rel="nofollow">
+                            Высшее образование кому за 30
+                        </a>
+                    </li>
+                    
+                      
+                </ul>
+                <img src="img/mti-1.webp" class="bd-placeholder-img  mb-3 w-100" />
+                <img src="img/mti-2.webp" class="bd-placeholder-img  mb-3 w-100" /> 
+                <img src="img/mti-3.webp" class="bd-placeholder-img  mb-3 w-100" />  
+                <img src="img/mti-4.webp" class="bd-placeholder-img  mb-3 w-100" /> 
+                <img src="img/mti-5.webp" class="bd-placeholder-img  mb-3 w-100" />               
+            </div>
+        </div>
+
+        <h2 id="clients" class="mt-5 text-center">Клиенты</h2>
+
+        <div class="accordion" id="accordionClients">
+        <div class="accordion-item">
+            <h3 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSkladikoff" aria-expanded="true" aria-controls="collapseSkladikoff">
+                    Skladikoff.ru
+                </button>
+            </h3>
+            <div id="collapseSkladikoff" class="accordion-collapse collapse show" data-bs-parent="#accordionClients">
+
+                <div class="accordion-body">
+                    <p>
+                        <a href="https://skladikoff.ru/" target="_blank" class="text-decoration-none">Складикофф Боксшеринг</a> - организация, которая сдает в аренду склады
+                    </p>
+                    <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSkladikoffBefore" aria-expanded="false" aria-controls="collapseSkladikoffBefore">
+                        Ситуация до
+                    </button>
+                    <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSkladikoffAfter" aria-expanded="false" aria-controls="collapseSkladikoffAfter">
+                        Ситуация после
+                    </button>
+
+                    <div class="collapse" id="collapseSkladikoffBefore">
+                        <div class="card card-body">
+                            <img src="img/skladikoff-1.png" class="bd-placeholder-img  mb-3 w-100" />
+                            <img src="img/skladikoff-2.png" class="bd-placeholder-img  mb-3 w-100" />             
+                        </div>
+                    </div>
+                    <div class="collapse" id="collapseSkladikoffAfter">
+                        <div class="card card-body">
+                            <img src="img/skladikoff-3.png" class="bd-placeholder-img  mb-3 w-100" />
+                            <img src="img/skladikoff-4.png" class="bd-placeholder-img  mb-3 w-100" />    
+                            <img src="img/skladikoff-5.png" class="bd-placeholder-img  mb-3 w-100" />
+                            <img src="img/skladikoff-6.png" class="bd-placeholder-img  mb-3 w-100" />
+                            <img src="img/skladikoff-7.png" class="bd-placeholder-img  mb-3 w-100" />
+                            <img src="img/skladikoff-8.png" class="bd-placeholder-img  mb-3 w-100" />
+                            <img src="img/skladikoff-9.png" class="bd-placeholder-img  mb-3 w-100" />
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+        </div>
+        <div class="accordion-item">
+            <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseS3333" aria-expanded="false" aria-controls="collapseS3333">
+                S3333.ru
+            </button>
+            </h3>
+            <div id="collapseS3333" class="accordion-collapse collapse" data-bs-parent="#accordionClients">
+                <div class="accordion-body">
+                    <p>
+                        <a href="https://s3333.ru/" target="_blank" class="text-decoration-none">s3333.ru</a> - оптовая интернет-площадка по продаже рамок, фотоальбомов и сублимации
+                    </p>
+                   <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseS3333Before" aria-expanded="false" aria-controls="collapseS3333Before">
+                        Ситуация до
+                    </button>
+                    <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseS3333fAfter" aria-expanded="false" aria-controls="collapseS3333fAfter">
+                        Ситуация после
+                    </button>
+
+                    <div class="collapse" id="collapseS3333Before">
+                        <div class="card card-body">
+                            <img src="img/s3333-1.png" class="bd-placeholder-img  mb-3 w-100" />
+                            <img src="img/s3333-2.png" class="bd-placeholder-img  mb-3 w-100" />  
+                            <img src="img/s3333-3.png" class="bd-placeholder-img  mb-3 w-100" />
+                            <img src="img/s3333-4.png" class="bd-placeholder-img  mb-3 w-100" />            
+                        </div>
+                    </div>
+                    <div class="collapse" id="collapseS3333fAfter">
+                        <div class="card card-body">   
+                            <img src="img/s3333-5.png" class="bd-placeholder-img  mb-3 w-100" />
+                            <img src="img/s3333-6.png" class="bd-placeholder-img  mb-3 w-100" />
+                            <img src="img/s3333-7.png" class="bd-placeholder-img  mb-3 w-100" />
+                            <img src="img/s3333-8.png" class="bd-placeholder-img  mb-3 w-100" />
+                            <img src="img/s3333-9.png" class="bd-placeholder-img  mb-3 w-100" />
+                            <img src="img/s3333-10.png" class="bd-placeholder-img  mb-3 w-100" />
+                        </div>
+                    </div>
+                
+                
+                </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDub" aria-expanded="false" aria-controls="collapseDub">
+                    dubformer.ai
+                </button>
+            </h3>
+            <div id="collapseDub" class="accordion-collapse collapse" data-bs-parent="#accordionClients">
+                <div class="accordion-body">
+                    <p>
+                        <a href="https://www.dubformer.ai/" target="_blank" class="text-decoration-none">dubformer.ai</a>
+                        - платформа для дубляжа с использованием ИИ, предназначенная для студий и команд локализации. 
+                        Функция переноса эмоций и полный рабочий процесс в студии обеспечивают аутентичный дубляж вещательного качества
+                    </p>
+                   <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDubBefore" aria-expanded="false" aria-controls="collapseDubBefore">
+                        Ситуация до
+                    </button>
+                    <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDubfAfter" aria-expanded="false" aria-controls="collapseDubfAfter">
+                        Ситуация после
+                    </button>
+
+                    <div class="collapse" id="collapseDubBefore">
+                        <div class="card card-body">
+                            <img src="img/dub-1.png" class="bd-placeholder-img  mb-3 w-100" />
+                            <img src="img/dub-2.png" class="bd-placeholder-img  mb-3 w-100" />         
+                        </div>
+                    </div>
+                    <div class="collapse" id="collapseDubfAfter">
+                        <div class="card card-body">   
+                            <img src="img/dub-3.png" class="bd-placeholder-img  mb-3 w-100" />
+                            <img src="img/dub-4.png" class="bd-placeholder-img  mb-3 w-100" />
+                        </div>
+                    </div>
+
+
+
+                </div>
+            </div>
+        </div>
+        </div>
+
+        <h2 id="prices" class="text-center mt-5 mb-3">Тарифы</h2>
+        <h3 class="text-center mt-5 mb-3">SEO</h3>
+        <div class="row row-cols-1 row-cols-md-3 mb-5 text-center">
+            <div class="col">
+                <div class="card mb-4 rounded-3 shadow-sm">
+                <div class="card-header py-3">
+                    <h4 class="my-0 fw-normal">Freelance</h4>
+                </div>
+                <div class="card-body">
+                    <h1 class="card-title pricing-card-title">3500 ₽<small class="text-body-secondary fw-light">/час</small></h1>
+                    <ul class="list-unstyled mt-3 mb-4">
+                        <li>Полный аудит-сайта</li>
+                        <li>Коммерческое предложение</li>
+                        <li>План работ и развития</li>
+                        <li>Оптимизация страниц по запросу</li>
+                    </ul>
+                    <a type="button" href="https://t.me/xxxtentationxx" class="w-100 btn btn-lg btn-outline-primary">Заказать</a>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card mb-4 rounded-3 shadow-sm">
+                <div class="card-header py-3">
+                    <h4 class="my-0 fw-normal">Support</h4>
+                </div>
+                <div class="card-body">
+                    <h1 class="card-title pricing-card-title">80 000 ₽<small class="text-body-secondary fw-light">/месяц</small></h1>
+                    <ul class="list-unstyled mt-3 mb-4">
+                        <li>Тариф Freelance</li>
+                        <li>Составление карты разделов сайта</li>
+                        <li>On-page оптимизация всего сайта</li>
+                        <li>Off-page оптимизация всего сайта</li>
+                        <li>Tech-page оптимизация всего сайта</li>
+                    </ul>
+                    <a type="button" href="https://t.me/xxxtentationxx" class="w-100 btn btn-lg btn-primary">Заказать</a>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card mb-4 rounded-3 shadow-sm border-primary">
+                <div class="card-header py-3 text-bg-primary border-primary">
+                    <h4 class="my-0 fw-normal">Full-time</h4>
+                </div>
+                <div class="card-body">
+                    <h1 class="card-title pricing-card-title">от 250 000 ₽<small class="text-body-secondary fw-light">/месяц</small></h1>
+                    <ul class="list-unstyled mt-3 mb-4">
+                        <li>Полное трудойстройство к вам в коллектив</li>
+                    </ul>
+                    <a type="button" href="https://t.me/xxxtentationxx" class="w-100 btn btn-lg btn-primary">Нанять</a>
+                </div>
+            </div>
+        </div>
+        </div>
+
+        <h3 class="text-center mt-5 mb-3">Разработка</h3>
+            <div class="row row-cols-1  mb-5 text-center">
+                <div class="col">
+                    <div class="card mb-4 rounded-3 shadow-sm">
+                        <div class="card-header py-3">
+                            <h4 class="my-0 fw-normal">Freelance</h4>
+                        </div>
+                        <div class="card-body">
+                            <h1 class="card-title pricing-card-title">3500 ₽<small class="text-body-secondary fw-light">/час</small></h1>
+                            <ul class="list-unstyled mt-3 mb-4">
+                                <li>Создание решения под ваше задание</li>
+                            </ul>
+                            <a type="button" href="https://t.me/xxxtentationxx" class="w-100 btn btn-lg btn-outline-primary">Заказать</a>
+                        </div>
+                </div>
+            </div>
+
+
+
+
+    </div>
+
+<div class="modal fade" id="imageModal" tabindex="-1">
+  <div class="modal-dialog modal-fullscreen">
+    <div class="modal-content bg-dark">
+        <button
+        type="button"
+        id="modalClose"
+        class="btn btn-light position-absolute top-0 end-0 m-3 fs-3 rounded-circle"
+        aria-label="Close">
+        ×
+      </button>
+      <div class="modal-body d-flex justify-content-center align-items-center p-0">
+        <img id="modalImage" class="img-fluid" alt="">
+      </div>
+    </div>
+  </div>
+</div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+        const modal = new bootstrap.Modal(document.getElementById('imageModal'));
+        const modalImage = document.getElementById('modalImage');
+        const modalClose = document.getElementById('modalClose');
+
+        document.querySelectorAll('img').forEach(img => {
+            img.addEventListener('click', () => {
+            modalImage.src = img.src;
+            modal.show();
+            });
+        });
+        modalClose.addEventListener('click', () => modal.hide());
+
+        });
+
+    </script>
+
+    <style>
+    #modalClose {
+        width: 48px;
+        height: 48px;
+        line-height: 1;
+        z-index: 1056; /* выше modal-content */
+    }
+    </style>
+
+    <script src="js/g5dashboard.js"></script>
+</body>
+
+
+</html>
